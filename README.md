@@ -15,7 +15,6 @@ next.js · typescript · tailwind · supabase · graphql · nextauth
 **some things i've shipped:**  
 → [daniel-clerkson.vercel.app](https://daniel-clerkson.vercel.app) — portfolio  
 → sanctuary — full-stack church platform (oauth, onboarding, supabase)  
-→ blw-teens-kano — sermon library, events, note-taking  
 → reliassist.co/blog — hashnode headless cms via graphql
 
 ---
